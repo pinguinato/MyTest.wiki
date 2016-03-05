@@ -1,1 +1,1 @@
-MyTest is a spce only for testing the power of a Git Repo
+MyTest is a space for testing the power of GIT
